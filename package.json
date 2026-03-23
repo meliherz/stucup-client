@@ -1,4 +1,4 @@
-{
+"{
   "name": "huddle-frontend",
   "version": "0.1.0",
   "private": true,
@@ -28,4 +28,4 @@
     "sass": "^1.57.1",
     "swiper": "^8.4.5"
   }
-}
+}"
