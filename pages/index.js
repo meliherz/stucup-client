@@ -1,4 +1,4 @@
-import { Inter } from "@next/font/google";
+import { Inter } from "next/font/google";
 import Hero from "../components/hero";
 import Layout from "../components/global/layout";
 import UpcomingEvents from "../components/upcoming-events";
